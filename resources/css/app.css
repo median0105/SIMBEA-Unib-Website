@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    html {
+        @apply bg-[#111111];
+    }
+
+    body {
+        @apply bg-[#111111] text-[#111111] antialiased;
+        font-family: 'Figtree', sans-serif;
+    }
+
+    th {
+        @apply font-semibold;
+    }
+
+    td, th {
+        @apply align-top;
+    }
+}
+
+@layer components {
+    .panel {
+        @apply border border-[#1b1b1b] bg-white;
+    }
+
+    .panel-soft {
+        @apply border border-[#d8d8d8] bg-white;
+    }
+
+    .field {
+        @apply mt-1 w-full border border-[#b9c1d0] bg-white px-3 py-2 text-sm text-[#111111] outline-none transition focus:border-[#2c4ec4] focus:ring-0;
+    }
+
+    .btn-primary {
+        @apply inline-flex items-center justify-center border border-[#b9c1d0] bg-white px-4 py-2 text-xs font-semibold uppercase tracking-wide text-[#1f3fae] transition hover:bg-[#f4f6fb];
+    }
+
+    .btn-secondary {
+        @apply inline-flex items-center justify-center border border-[#b9c1d0] bg-[#f3f3f3] px-4 py-2 text-xs font-semibold uppercase tracking-wide text-[#444] transition hover:bg-[#ececec];
+    }
+
+    .badge {
+        @apply inline-flex items-center justify-center px-2 py-1 text-[11px] font-semibold;
+    }
+
+    .sim-shell {
+        @apply min-h-screen w-full bg-[#1f1f1f] p-0 md:p-0;
+    }
+
+    .sim-sidebar {
+        @apply bg-[#2c4ec4] text-white;
+    }
+
+    .sim-sidebar-link {
+        @apply block border-t border-white/25 px-4 py-3 text-[12px] font-semibold text-white/95 transition hover:bg-[#2443ae];
+    }
+
+    .sim-sidebar-link-active {
+        @apply bg-[#2443ae];
+    }
+
+    .sim-topbar {
+        @apply border-b border-[#e5e5e5] bg-white px-4 py-4;
+    }
+
+    .sim-content {
+        @apply bg-[#f6f6f6] p-4 md:p-5;
+    }
+
+    .sim-section {
+        @apply border border-[#d9d9d9] bg-white;
+    }
+
+    .sim-section-title {
+        @apply border-b border-[#ececec] bg-[#f2f2f2] px-4 py-2 text-sm font-semibold text-[#222];
+    }
+
+    .sim-table {
+        @apply min-w-full border-collapse text-left text-xs text-[#222];
+    }
+
+    .sim-table th {
+        @apply border border-[#bababa] bg-white px-3 py-2;
+    }
+
+    .sim-table td {
+        @apply border border-[#bababa] px-3 py-2;
+    }
+
+    .sim-login-bg {
+        background:
+            radial-gradient(circle at 14% 70%, rgba(70, 100, 255, 0.28) 0, rgba(70, 100, 255, 0.28) 13%, transparent 13.5%, transparent 22%, rgba(70, 100, 255, 0.14) 22.5%, rgba(70, 100, 255, 0.14) 30%, transparent 30.5%),
+            radial-gradient(circle at 78% 32%, rgba(80, 110, 255, 0.16) 0, rgba(80, 110, 255, 0.16) 18%, transparent 18.5%),
+            radial-gradient(ellipse at 84% 52%, rgba(80, 110, 255, 0.18) 0, rgba(80, 110, 255, 0.18) 18%, transparent 19%),
+            #2d50ca;
+    }
+
+    .sim-logo-mark {
+        @apply flex h-20 w-20 items-center justify-center rounded-[28%] border-[6px] border-[#283b87] bg-[#ffdd00] text-[#203581] shadow-[0_0_0_6px_rgba(255,255,255,0.1)];
+        clip-path: polygon(50% 0%, 79% 13%, 100% 40%, 92% 74%, 50% 100%, 8% 74%, 0% 40%, 21% 13%);
+    }
+
+    .status-layak {
+        @apply bg-[#28ff28] text-[#111];
+    }
+
+    .status-catatan {
+        @apply bg-[#ffe34f] text-[#111];
+    }
+
+    .status-tidak {
+        @apply bg-[#ff2f2f] text-white;
+    }
+}
